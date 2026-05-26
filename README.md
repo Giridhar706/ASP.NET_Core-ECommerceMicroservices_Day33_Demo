@@ -200,6 +200,3 @@ Navigate to the `ProductService` directory and execute:
 ## License
 
 This project is created for educational and assignment purposes.
-
-
-   
